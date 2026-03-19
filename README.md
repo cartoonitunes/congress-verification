@@ -1,6 +1,6 @@
 # Blockchain Congress Contract — Bytecode Verification
 
-Bytecode verification for the ethereum.org "Blockchain Congress" governance example, deployed by Vitalik Buterin on December 28, 2015.
+Bytecode verification for the ethereum.org "Blockchain Congress" governance example, deployed by Alex Van de Sande on December 28, 2015.
 
 ## Contract Details
 
